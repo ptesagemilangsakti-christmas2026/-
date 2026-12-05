@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undangan Natal 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Poppins:wght@400;500;600&display=swap">
+<style>
+/* VOICE: warm, elegant, festive — a company Christmas invitation
+   IDEA: a letter delivered from a Christmas mailbox; tap to open it
+   PICTURE: the animated invitation video in a gold-framed card
+   COLOUR and TYPE: deep emerald ground, maroon accent, gold lines; Cardo + Poppins
+   LAYOUT: one centred column — video card, then the event details, then actions */
+:root{color-scheme:light dark;--bg:#0f3a2c;--bg2:#0a2a20;--gold:#d9b25f;--gold2:#b8892b;--cream:#fbf7ee;--ink:#2f2c25;--maroon:#7a1628;--emerald:#08784f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#17513d 0%,var(--bg) 45%,var(--bg2) 100%);color:var(--cream);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Cardo,Georgia,serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.wrap{max-width:520px;margin:0 auto;padding:28px 16px 48px}
+.head{text-align:center;margin-bottom:18px}
+.head p{margin:0 0 6px;color:var(--gold);font-size:14px}
+.head h1{font-size:clamp(32px,8vw,44px);color:var(--cream)}
+.card{position:relative;border-radius:18px;padding:10px;background:linear-gradient(145deg,#e7c77d,#a87a25 55%,#e2bf72);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.screen{position:relative;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:2/3}
+.screen video,.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cover{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:10px;padding:0 20px 28px;background:linear-gradient(to top,rgba(10,30,22,.85) 0%,rgba(10,30,22,.15) 45%,transparent 70%);border:0;color:var(--cream);cursor:pointer;font:inherit;width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--maroon);color:#fff;font-weight:600;font-size:17px;box-shadow:0 0 0 2px var(--gold),0 10px 24px rgba(0,0,0,.35);animation:pulse 2.2s ease-in-out infinite}
+.cover small{font-size:13px;opacity:.9}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.cover:focus-visible .btn,.act a:focus-visible,.act button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.replay{position:absolute;right:12px;top:12px;display:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--gold);background:rgba(15,58,44,.85);color:var(--cream);font:500 14px Poppins,sans-serif;cursor:pointer}
+.replay.on{display:block}
+</style>
+<main class="wrap">
+  <header class="head">
+    <p>PT Esa Gemilang Sakti mengundang Anda</p>
+    <h1>Christmas Office Gathering</h1>
+  </header>
+
+  <div class="card">
+    <div class="screen">
+      <video id="v" src="undangan.mp4" poster="poster.jpg" playsinline preload="auto"></video>
+      <button class="cover" id="open" aria-label="Buka undangan dan putar video">
+        <span class="btn">✉ Buka Undangan</span>
+        <small>Nyalakan suara untuk pengalaman terbaik</small>
+      </button>
+      <button class="replay" id="again">↻ Putar lagi</button>
+    </div>
+  </div>
+
+
+<style>
+.rsvp{margin-top:26px;background:var(--cream);color:var(--ink);border-radius:16px;padding:24px 22px;box-shadow:0 14px 40px rgba(0,0,0,.3);text-align:center}
+.rsvp h2{font-size:30px;color:var(--maroon)}
+.rsvp .hi{font-size:18px;margin:12px 0 2px}
+.rsvp .due{font-size:14px;color:#6d6656;margin:2px 0 16px}
+.rsvp label{display:block;text-align:left;font-size:14px;font-weight:600;color:var(--gold2);margin:0 0 14px}
+.rsvp input{display:block;width:100%;margin-top:6px;min-height:48px;padding:10px 14px;font:16px Poppins,sans-serif;border:1.5px solid #d9cba6;border-radius:12px;background:#fff;color:var(--ink)}
+.choice{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:14px}
+.choice button{min-height:56px;border-radius:12px;border:2px solid #d9cba6;background:#fff;color:var(--ink);font:600 16px Poppins,sans-serif;cursor:pointer}
+.choice button[aria-pressed=true].yes{border-color:var(--emerald);background:var(--emerald);color:#fff}
+.choice button[aria-pressed=true].no{border-color:var(--maroon);background:var(--maroon);color:#fff}
+.send{width:100%;min-height:52px;border:0;border-radius:999px;background:var(--gold2);color:#fff;font:600 17px Poppins,sans-serif;cursor:pointer}
+.send:disabled{opacity:.5;cursor:default}
+.rsvp button:focus-visible,.rsvp input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.msg{min-height:22px;font-size:14px;margin:10px 0 0;color:var(--maroon)}
+.done{display:none}
+.done.on{display:block}
+.done .big{font-family:Cardo,serif;font-size:26px;font-weight:700;color:var(--emerald);margin:10px 0 4px}
+.link{background:none;border:0;color:var(--gold2);text-decoration:underline;font:500 14px Poppins,sans-serif;cursor:pointer;min-height:44px}
+</style>
+  <section class="rsvp" id="rsvp" aria-label="Konfirmasi kehadiran">
+    <h2>Konfirmasi Kehadiran</h2>
+    <div id="ask">
+      <p class="hi" id="hi" hidden>Halo, <b id="hiName"></b>!</p>
+      <p class="due">Mohon konfirmasi paling lambat Kamis, 17 Desember 2026</p>
+      <label id="nameWrap" hidden>Nama lengkap<input id="nameIn" autocomplete="name" placeholder="Tulis nama Anda"></label>
+      <div class="choice" role="group" aria-label="Pilihan kehadiran">
+        <button type="button" class="yes" data-v="HADIR" aria-pressed="false">Hadir</button>
+        <button type="button" class="no" data-v="TIDAK HADIR" aria-pressed="false">Tidak Hadir</button>
+      </div>
+      <button type="button" class="send" id="send" disabled>Kirim Konfirmasi</button>
+      <p class="msg" id="msg" role="status"></p>
+    </div>
+    <div class="done" id="done" role="status">
+      <p class="big">Terima kasih!</p>
+      <p id="doneText"></p>
+      <button type="button" class="link" id="change">Ubah jawaban</button>
+    </div>
+  </section>
+
+<style>
+.info{margin-top:26px;background:var(--cream);color:var(--ink);border-radius:16px;padding:24px 22px;box-shadow:0 14px 40px rgba(0,0,0,.3)}
+.info h2{font-size:32px;color:var(--maroon);text-align:center}
+.tag{font-family:Cardo,serif;font-style:italic;color:var(--gold2);text-align:center;margin:4px 0 18px;font-size:18px}
+.row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 12px;padding:11px 0;border-top:1px solid #e8dcc0}
+.row dt{color:var(--gold2);font-size:13px;font-weight:600}
+.row dd{margin:0;font-size:16px}
+.row dd b{font-weight:600}
+.dots{display:inline-flex;gap:6px;vertical-align:middle;margin-right:6px}
+.dots i{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--gold2)}
+.rules{margin:6px 0 0;padding-left:18px;font-size:15px}
+.act{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:18px}
+.act a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px 12px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none}
+.act .p{background:var(--emerald);color:#fff}
+.act .s{border:1.5px solid var(--emerald);color:var(--emerald)}
+.foot{text-align:center;color:var(--gold);font-size:13px;margin-top:22px}
+@media(max-width:380px){.row{grid-template-columns:1fr}.act{grid-template-columns:1fr}}
+</style>
+  <section class="info" aria-label="Detail acara">
+    <h2>Detail Acara</h2>
+    <p class="tag">“A Season of Joy &amp; Togetherness”</p>
+    <dl>
+      <div class="row"><dt>Tanggal</dt><dd><b>Senin, 21 Desember 2026</b></dd></div>
+      <div class="row"><dt>Waktu</dt><dd>15.00 WIB – selesai</dd></div>
+      <div class="row"><dt>Tempat</dt><dd><b>JA'O BAJAWA</b><br>Jl. Daan Mogot No. 79, Duri Kepa, Kebon Jeruk, Jakarta Barat</dd></div>
+      <div class="row"><dt>Dress code</dt><dd><span class="dots"><i style="background:#7a1628"></i><i style="background:#08784f"></i></span>Merah Maroon &amp; Hijau Emerald</dd></div>
+      <div class="row"><dt>Tukar kado</dt><dd>Minimal <b>Rp50.000</b>
+        <ul class="rules"><li>Tidak boleh berupa makanan</li><li>Wajib sertakan struk pembelian</li></ul></dd></div>
+      <div class="row"><dt>Acara</dt><dd>Games, tukar kado, makan malam bersama, doorprize &amp; fun awards, sesi foto</dd></div>
+    </dl>
+    <div class="act">
+      <a class="p" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Christmas%20Office%20Gathering%20PT%20Esa%20Gemilang%20Sakti&amp;dates=20261221T150000/20261221T190000&amp;ctz=Asia/Jakarta&amp;location=JA%27O%20BAJAWA%2C%20Jl.%20Daan%20Mogot%20No.%2079%2C%20Kebon%20Jeruk%2C%20Jakarta%20Barat&amp;details=Dress%20code%3A%20Merah%20Maroon%20%26%20Hijau%20Emerald.%20Tukar%20kado%20minimal%20Rp50.000%20(bukan%20makanan%2C%20sertakan%20struk)." target="_blank" rel="noopener">Simpan ke Kalender</a>
+      <a class="s" href="https://www.google.com/maps/search/?api=1&amp;query=JA%27O%20BAJAWA%20Jl.%20Daan%20Mogot%20No.%2079%20Jakarta%20Barat" target="_blank" rel="noopener">Lihat Lokasi</a>
+    </div>
+  </section>
+
+  <p class="foot">Panitia Christmas Office Gathering 2026 · HRD PT Esa Gemilang Sakti</p>
+</main>
+
+<script>
+{
+  const v = document.getElementById('v');
+  const open = document.getElementById('open');
+  const again = document.getElementById('again');
+  const play = () => {
+    v.muted = false;
+    v.controls = true;
+    const p = v.play();
+    if (p && p.catch) p.catch(() => { v.muted = true; v.play().catch(() => {}); });
+    open.style.display = 'none';
+    again.classList.remove('on');
+  };
+  open.addEventListener('click', play);
+  again.addEventListener('click', () => { v.currentTime = 0; play(); });
+  v.addEventListener('ended', () => again.classList.add('on'));
+}
+</script>
+
+<script>
+{
+  const FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLScf4gpqJbajww-4X3qqeFOC1ICt3FUj2BlBt5T4Y31L_3QHPQ/formResponse';
+  const F_NAMA = 'entry.1492280241', F_HADIR = 'entry.1385240334';
+  const $ = id => document.getElementById(id);
+  const q = new URLSearchParams(location.search);
+  const fromLink = (q.get('nama') || '').trim();
+  let pick = '';
+  if (fromLink) { $('hi').hidden = false; $('hiName').textContent = fromLink; }
+  else { $('nameWrap').hidden = false; }
+  const nama = () => fromLink || $('nameIn').value.trim();
+  const ready = () => { $('send').disabled = !(pick && nama()); };
+  const btns = document.querySelectorAll('.choice button');
+  btns.forEach(b => b.addEventListener('click', () => {
+    pick = b.dataset.v;
+    btns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    ready();
+  }));
+  $('nameIn').addEventListener('input', ready);
+  const showDone = (n, v) => {
+    $('doneText').textContent = n + ', konfirmasi Anda (' + (v === 'HADIR' ? 'Hadir' : 'Tidak Hadir') + ') sudah kami terima.' + (v === 'HADIR' ? ' Sampai jumpa di JA\'O BAJAWA!' : '');
+    $('ask').style.display = 'none'; $('done').classList.add('on');
+  };
+  const key = 'rsvp:' + (fromLink || '');
+  try { const s = JSON.parse(localStorage.getItem(key) || 'null'); if (s && fromLink) showDone(s.n, s.v); } catch (e) {}
+  $('change').addEventListener('click', () => { $('done').classList.remove('on'); $('ask').style.display = ''; });
+  $('send').addEventListener('click', async () => {
+    const n = nama();
+    if (!n || !pick) return;
+    $('send').disabled = true; $('msg').textContent = 'Mengirim...';
+    try {
+      const body = new URLSearchParams();
+      body.append(F_NAMA, n); body.append(F_HADIR, pick);
+      await fetch(FORM_URL, { method: 'POST', mode: 'no-cors', body });
+      $('msg').textContent = '';
+      try { localStorage.setItem(key, JSON.stringify({ n, v: pick })); } catch (e) {}
+      showDone(n, pick);
+    } catch (e) {
+      $('msg').textContent = 'Gagal mengirim. Periksa koneksi internet lalu coba lagi.';
+      $('send').disabled = false;
+    }
+  });
+}
+</script>
+</body>
+</html>
